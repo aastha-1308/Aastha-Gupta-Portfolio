@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Libre Caslon Text", Georgia, serif;
+  --font-sans: "Manrope", sans-serif;
+  
+  --color-paper-white: #FFFFFF;
+  --color-ink-black: #000000;
+  --color-indigo-accent: #4F46E5;
+  --color-subtle-gray: #E5E7EB;
+  --color-surface-bg: #f8f9fa;
+  --color-text-muted: #4c4546;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-paper-white);
+  color: var(--color-ink-black);
+}
+
+.scroll-smooth {
+  scroll-behavior: smooth;
+}
+
